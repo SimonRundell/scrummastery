@@ -1,0 +1,35 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+node_modules/
+
+# Build outputs
+dist/
+
+# Env files
+.env
+.env.*
+claude-key.txt
+
+# Coverage
+coverage/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Vite cache
+.vite/
